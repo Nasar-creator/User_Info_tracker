@@ -4,7 +4,6 @@
   text-align: center;
 }
 
-/* Form Styles */
 .form-container {
   margin-bottom: 20px;
   border: 1px solid #ddd;
@@ -19,7 +18,6 @@ input {
   border: 1px solid #ccc;
 }
 
-/* Table Styles */
 .table-container {
   display: flex;
   justify-content: center;
@@ -38,7 +36,6 @@ input {
   background-color: #f2f2f2;
 }
 
-/* Buttons */
 button {
   padding: 8px 15px;
   cursor: pointer;
